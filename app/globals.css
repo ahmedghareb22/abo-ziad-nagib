@@ -1,0 +1,99 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-primary: #0B1714;
+    --bg-secondary: #10211D;
+    --bg-card: #142923;
+    --accent-gold: #C8A96B;
+    --accent-green: #8FAF9F;
+    --text-main: #F4F1E8;
+    --text-muted: #B7C1BA;
+    --border-color: #263C35;
+    --color-success: #789B82;
+    --color-error: #A66A6A;
+  }
+
+  html, body {
+    background-color: var(--bg-primary);
+    color: var(--text-main);
+    font-family: var(--font-cairo), system-ui, -apple-system, sans-serif;
+    min-height: 100vh;
+    scroll-behavior: smooth;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0B1714;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #263C35;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #C8A96B;
+}
+
+/* Islamic Geometric Pattern CSS Overlay */
+.islamic-pattern {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  opacity: 0.04;
+  pointer-events: none;
+  background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M30 0l5.878 18.09h19.021L39.51 29.18l5.878 18.09L30 36.09l-15.388 11.18 5.878-18.09L5.101 18.09h19.021L30 0z' fill='%23C8A96B' fill-opacity='0.4' fill-rule='evenodd'/%3E%3C/svg%3E");
+}
+
+.spiritual-bg {
+  background: radial-gradient(circle at 50% 50%, #10211D 0%, #0B1714 100%);
+}
+
+.card-hover {
+  border: 1px solid #263C35;
+  transition: all 0.3s ease;
+}
+
+.card-hover:hover {
+  border-color: #C8A96B;
+  background-color: #1a332c;
+  transform: translateY(-2px);
+}
+
+.serif-title {
+  font-family: var(--font-amiri), serif;
+}
+
+.font-quran {
+  font-family: var(--font-amiri), serif;
+}
+
+.font-body {
+  font-family: var(--font-cairo), sans-serif;
+}
+
+/* Soft gold glow for active elements */
+.gold-glow {
+  box-shadow: 0 0 25px -5px rgba(200, 169, 107, 0.15);
+}
+
+.gold-border-glow {
+  border-color: rgba(200, 169, 107, 0.4);
+  box-shadow: 0 0 15px -3px rgba(200, 169, 107, 0.12);
+}
+
+/* Custom glass effect */
+.glass-panel {
+  background: rgba(20, 41, 35, 0.85);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(38, 60, 53, 0.8);
+}

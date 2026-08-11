@@ -1,0 +1,6 @@
+{
+  "name": "صدقة جارية — نجيب محمد الغزالي",
+  "description": "موقع صدقة جارية عن روح المرحوم نجيب محمد الغزالي، يضم القرآن الكريم والأذكار والسبحة الإلكترونية والأدعية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
